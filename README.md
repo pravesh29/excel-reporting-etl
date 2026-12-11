@@ -4,6 +4,8 @@ A Python pipeline that replaces the monthly copy-paste job of merging Excel expo
 
 > **This is a learning and portfolio sample.** The input workbooks are generated: customers, reps and bookings are made up ("Customer 01032", "North Rep 2"). No code or data comes from any employer.
 
+![12 messy branch exports, one clean report](docs/pipeline_summary.svg)
+
 ## The problem
 
 Each branch sends a monthly export, and no two look the same:
